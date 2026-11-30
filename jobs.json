@@ -1,1 +1,71 @@
-[]
+[
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
+    "title": "Consultant Fonduri Europene Junior",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.547Z",
+    "status": "scraped",
+    "tags": [
+      "cereri finanțare",
+      "proiecte europene"
+    ],
+    "matchPercentage": 95,
+    "reason": "Poziție junior exact în consultanță fonduri europene, cu proiecte și cereri de finanțare."
+  },
+  {
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
+    "title": "Consultant Fonduri Europene",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.547Z",
+    "status": "scraped",
+    "tags": [
+      "cereri finanțare",
+      "accesare fonduri"
+    ],
+    "matchPercentage": 88,
+    "reason": "Consultant fonduri europene la nivel mediu, cu elaborare de proiecte și depunere de cereri de finanțare."
+  },
+  {
+    "url": "https://www.entex.ro/jobs/european-funds-expert",
+    "title": "EUROPEAN FUNDS EXPERT",
+    "company": "ENTEX LOGIC SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.536Z",
+    "status": "scraped",
+    "tags": [
+      "fonduri europene",
+      "cereri finanțare"
+    ],
+    "matchPercentage": 85,
+    "reason": "Domeniul vizează direct accesarea și gestionarea fondurilor europene, iar descrierea unei echipe tinere nu impune experiență îndelungată."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3423252",
+    "title": "CONSILIER/EXPERT/INSPECTOR/REFERENT/ECONOMIST ÎN RELATII ECONOMICE INTERNATIONALE",
+    "company": "CHIULAN SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.560Z",
+    "status": "scraped",
+    "tags": [
+      "comerț internațional",
+      "relații internaționale"
+    ],
+    "matchPercentage": 70,
+    "reason": "Consilier în relații economice internaționale, domeniu direct relevant, la nivel mediu (3-5 ani)."
+  }
+]
