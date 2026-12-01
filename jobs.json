@@ -10,11 +10,28 @@
     "date": "2026-11-29T21:16:40.547Z",
     "status": "scraped",
     "tags": [
-      "cereri finanțare",
-      "proiecte europene"
+      "fonduri europene",
+      "management proiect"
     ],
-    "matchPercentage": 95,
-    "reason": "Poziție junior exact în consultanță fonduri europene, cu proiecte și cereri de finanțare."
+    "matchPercentage": 88,
+    "reason": "Rol junior explicit de asistență la elaborarea proiectelor și depunerea cererilor de finanțare europeană, nivel și domeniu potrivite."
+  },
+  {
+    "url": "https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/London-United-Kingdom/Research-Executive---Public-Sector---Charities_JR1171",
+    "title": "Research Executive - Public Sector &amp; Charities",
+    "company": "YOUGOV CP ROMANIA S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:29:00.007Z",
+    "status": "scraped",
+    "tags": [
+      "Cercetare documentară",
+      "Redactare rapoarte"
+    ],
+    "matchPercentage": 85,
+    "reason": "Rolul de cercetare în sectorul public se potrivește direct cu analiza politicilor publice și redactarea rapoartelor, la un nivel accesibil."
   },
   {
     "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
@@ -27,45 +44,44 @@
     "date": "2026-11-29T21:16:40.547Z",
     "status": "scraped",
     "tags": [
-      "cereri finanțare",
-      "accesare fonduri"
-    ],
-    "matchPercentage": 88,
-    "reason": "Consultant fonduri europene la nivel mediu, cu elaborare de proiecte și depunere de cereri de finanțare."
-  },
-  {
-    "url": "https://www.entex.ro/jobs/european-funds-expert",
-    "title": "EUROPEAN FUNDS EXPERT",
-    "company": "ENTEX LOGIC SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.536Z",
-    "status": "scraped",
-    "tags": [
       "fonduri europene",
       "cereri finanțare"
     ],
-    "matchPercentage": 85,
-    "reason": "Domeniul vizează direct accesarea și gestionarea fondurilor europene, iar descrierea unei echipe tinere nu impune experiență îndelungată."
+    "matchPercentage": 82,
+    "reason": "Consultație și elaborare de proiecte pentru accesarea fondurilor europene, potrivit direct competențelor de scriere și gestionare a cererilor de finanțare."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3423252",
-    "title": "CONSILIER/EXPERT/INSPECTOR/REFERENT/ECONOMIST ÎN RELATII ECONOMICE INTERNATIONALE",
-    "company": "CHIULAN SRL",
+    "url": "https://globalworker.ro/job/junior-immigration-specialist",
+    "title": "Junior Immigration Specialist",
+    "company": "GLOBALWORKER S.R.L.",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T20:57:48.560Z",
+    "date": "2026-12-01T16:34:47.359Z",
     "status": "scraped",
     "tags": [
-      "comerț internațional",
-      "relații internaționale"
+      "drept UE",
+      "documente oficiale"
     ],
-    "matchPercentage": 70,
-    "reason": "Consilier în relații economice internaționale, domeniu direct relevant, la nivel mediu (3-5 ani)."
+    "matchPercentage": 62,
+    "reason": "Specialist imigrare junior cu studii juridice și 0-3 ani experiență, parțial relevant prin drept UE, documente și context internațional."
+  },
+  {
+    "url": "https://yougov.wd103.myworkdayjobs.com/en-US/YouGov_External_Careers/job/Zurich-Switzerland/Trainee-in-der-Sozialforschung--befristet-auf-1-Jahr-_JR0880",
+    "title": "Trainee in der Sozialforschung (befristet auf 1 Jahr)",
+    "company": "YOUGOV CP ROMANIA S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:29:00.007Z",
+    "status": "scraped",
+    "tags": [
+      "cercetare documentara",
+      "analiza politica"
+    ],
+    "matchPercentage": 62,
+    "reason": "Trainee in cercetare sociala cu sarcini de cercetare, documentare si raportare pe teme politice si societale, partial relevant pentru profilul tau."
   }
 ]
