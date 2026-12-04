@@ -1,92 +1,37 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
-    "title": "Working Student – Technical Project Administration",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-junior",
+    "title": "Consultant Fonduri Europene Junior",
+    "company": "NEOTRUST LAND S.R.L.",
     "location": [
-      "Cluj-Napoca",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
+    "date": "2026-12-03T17:59:32.063Z",
     "status": "scraped",
     "tags": [
-      "buget",
-      "raportare"
+      "Fonduri europene",
+      "Cereri finanțare"
     ],
-    "matchPercentage": 70,
-    "reason": "Working student în administrare de proiecte, nivel ideal și sarcini de planificare, buget și raportare, deși tehnice."
+    "matchPercentage": 92,
+    "reason": "Rol junior de consultant fonduri europene, aliniat direct cu elaborarea și depunerea cererilor de finanțare."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163653151-junior-managers-program-controlling-area-timisoara",
-    "title": "Junior Managers Program | Controlling Area Timisoara",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Timișoara",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:50:37.348Z",
-    "status": "scraped",
-    "tags": [
-      "analiză bugetară",
-      "analiză statistică"
-    ],
-    "matchPercentage": 68,
-    "reason": "Program junior de controlling financiar, nivel potrivit și competențe de analiză bugetară și statistică, deși mediul e corporatist."
-  },
-  {
-    "url": "https://www.romania.bnpparibas.com/en/jobs/charge-de-controle-operationnel-permanent-2/",
-    "title": "Chargé de Contrôle Opérationnel Permanent",
-    "company": "BNP PARIBAS S.A. PARIS SUCURSALA BUCURESTI",
+    "url": "https://www.entex.ro/jobs/european-funds-expert",
+    "title": "EUROPEAN FUNDS EXPERT",
+    "company": "ENTEX LOGIC SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-02T09:10:00.840Z",
+    "date": "2026-12-03T17:59:31.988Z",
     "status": "scraped",
     "tags": [
-      "audit",
-      "rapoarte"
+      "fonduri europene",
+      "management proiecte"
     ],
-    "matchPercentage": 65,
-    "reason": "Control operațional bancar cu audit, rapoarte și aspecte reglementare, nivel entry-level, dar domeniu doar parțial înrudit."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/i85JQZTNPQ",
-    "title": "Project Controller (Constructii)",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:38:19Z",
-    "status": "scraped",
-    "tags": [
-      "analiză bugetară",
-      "rapoarte"
-    ],
-    "matchPercentage": 62,
-    "reason": "Controller de proiecte în construcții, cu analiză bugetară și rapoarte financiare, nivel acceptabil, dar domeniu parțial diferit."
-  },
-  {
-    "url": "https://bearingpoint.ro/en-ro/careers/open-roles/offer?id=T8583153",
-    "title": "AI Editor — Agent Lab (Juniors) Sibiu",
-    "company": "BEARINGPOINT SRL",
-    "location": [
-      "Sibiu",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.494Z",
-    "status": "scraped",
-    "tags": [
-      "consultanță",
-      "rapoarte"
-    ],
-    "matchPercentage": 60,
-    "reason": "Poziție junior în consultanță, deschisă studenților de master, cu elaborare de propuneri și livrabile pentru practici europene, potrivită parțial competențelor de consultanță și redactare."
+    "matchPercentage": 85,
+    "reason": "Expert fonduri europene, foloseste direct competentele de accesare si management al finantarii europene."
   }
 ]
