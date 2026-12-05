@@ -10,28 +10,45 @@
     "date": "2026-12-03T17:59:32.063Z",
     "status": "scraped",
     "tags": [
-      "Fonduri europene",
-      "Cereri finanțare"
+      "fonduri europene",
+      "management de proiect"
     ],
     "matchPercentage": 92,
-    "reason": "Rol junior de consultant fonduri europene, aliniat direct cu elaborarea și depunerea cererilor de finanțare."
+    "reason": "Rol junior de consultanță în fonduri europene, cu elaborare de proiecte și dosare de finanțare."
   },
   {
-    "url": "https://www.entex.ro/jobs/european-funds-expert",
-    "title": "EUROPEAN FUNDS EXPERT",
-    "company": "ENTEX LOGIC SRL",
+    "url": "https://www.neotrust.ro/cariere/consultant-fonduri-europene-2",
+    "title": "Consultant Fonduri Europene",
+    "company": "NEOTRUST LAND S.R.L.",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:32.062Z",
+    "status": "scraped",
+    "tags": [
+      "fonduri europene",
+      "scriere cereri finanțare"
+    ],
+    "matchPercentage": 80,
+    "reason": "Elaborare de proiecte europene și cereri de finanțare, potrivit ca nivel mid."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
+    "title": "Working Student - Paralegal",
+    "company": "ROBERT BOSCH SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.988Z",
+    "date": "2026-12-04T14:35:34.203Z",
     "status": "scraped",
     "tags": [
-      "fonduri europene",
-      "management proiecte"
+      "interpretare legislativă",
+      "redactare documente"
     ],
-    "matchPercentage": 85,
-    "reason": "Expert fonduri europene, foloseste direct competentele de accesare si management al finantarii europene."
+    "matchPercentage": 62,
+    "reason": "Internship juridic care valorifică parțial competențele de interpretare legislativă și redactare de documente."
   }
 ]
