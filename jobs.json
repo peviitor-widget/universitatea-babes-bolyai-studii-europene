@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
+    "title": "Working Student – Technical Project Administration",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:57:59.115Z",
+    "status": "scraped",
+    "tags": [
+      "management proiecte",
+      "raportare"
+    ],
+    "matchPercentage": 65,
+    "reason": "Working student in administrarea proiectelor folosind planificare, buget si raportare."
+  },
+  {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164990489-corporate-communication-and-pr-specialist",
     "title": "Corporate Communication and PR Specialist",
     "company": "ROBERT BOSCH SRL",
@@ -8,13 +26,30 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:55:16.753Z",
+    "date": "2026-12-08T17:57:59.115Z",
     "status": "scraped",
     "tags": [
-      "comunicare instituțională",
-      "relații cu presa"
+      "comunicare",
+      "relații presă"
     ],
-    "matchPercentage": 62,
-    "reason": "Specialist comunicare corporate si PR foloseste direct comunicarea institutionala si relatiile cu presa, domeniu partial potrivit la nivel de specialist."
+    "matchPercentage": 65,
+    "reason": "Comunicare corporativă și PR se potrivesc parțial cu comunicare instituțională/relații cu presa, dar nu e axat pe UE/politici publice; nivel probabil entry/mid."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159581609-project-manager-officer",
+    "title": "Project Manager Officer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:57:59.115Z",
+    "status": "scraped",
+    "tags": [
+      "management proiecte",
+      "planificare"
+    ],
+    "matchPercentage": 60,
+    "reason": "Rol PMO de gestionare a portofoliului si datelor de proiect, potrivire partiala pe management de proiect."
   }
 ]
