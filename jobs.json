@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
-    "title": "Working Student – Technical Project Administration",
-    "company": "ROBERT BOSCH SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
-    "status": "scraped",
-    "tags": [
-      "management proiecte",
-      "raportare"
-    ],
-    "matchPercentage": 65,
-    "reason": "Working student in administrarea proiectelor folosind planificare, buget si raportare."
-  },
-  {
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164990489-corporate-communication-and-pr-specialist",
     "title": "Corporate Communication and PR Specialist",
     "company": "ROBERT BOSCH SRL",
@@ -26,30 +8,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
+    "date": "2026-12-09T20:23:17.471Z",
     "status": "scraped",
     "tags": [
-      "comunicare",
-      "relații presă"
+      "comunicare instituțională",
+      "relații cu presa"
     ],
     "matchPercentage": 65,
-    "reason": "Comunicare corporativă și PR se potrivesc parțial cu comunicare instituțională/relații cu presa, dar nu e axat pe UE/politici publice; nivel probabil entry/mid."
+    "reason": "Comunicare corporativă și relații cu presa, potrivire parțială pe comunicare instituțională la nivel potrivit."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159581609-project-manager-officer",
-    "title": "Project Manager Officer",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
+    "title": "Working Student – Technical Project Administration",
     "company": "ROBERT BOSCH SRL",
     "location": [
-      "România"
+      "Cluj-Napoca",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-08T17:57:59.115Z",
+    "date": "2026-12-09T20:23:17.471Z",
     "status": "scraped",
     "tags": [
-      "management proiecte",
-      "planificare"
+      "management proiect",
+      "planificare buget"
     ],
-    "matchPercentage": 60,
-    "reason": "Rol PMO de gestionare a portofoliului si datelor de proiect, potrivire partiala pe management de proiect."
+    "matchPercentage": 62,
+    "reason": "Working student în administrarea proiectelor, nivel potrivit și folosește direct planificare, buget și raportare."
   }
 ]
