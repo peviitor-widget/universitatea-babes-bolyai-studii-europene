@@ -1,38 +1,56 @@
 [
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164990489-corporate-communication-and-pr-specialist",
-    "title": "Corporate Communication and PR Specialist",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163692859-working-student-paralegal",
+    "title": "Working Student - Paralegal",
     "company": "ROBERT BOSCH SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T22:15:46.695Z",
     "status": "scraped",
     "tags": [
-      "comunicare instituțională",
-      "relații cu presa"
+      "interpretare legislativă",
+      "drept UE"
     ],
-    "matchPercentage": 65,
-    "reason": "Comunicare corporativă și relații cu presa, potrivire parțială pe comunicare instituțională la nivel potrivit."
+    "matchPercentage": 68,
+    "reason": "Internship juridic care foloseste direct interpretarea legislativa si redactarea de documente, nivel potrivit."
   },
   {
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162666109-working-student-technical-project-administration",
-    "title": "Working Student – Technical Project Administration",
-    "company": "ROBERT BOSCH SRL",
+    "url": "https://jobs.smartrecruiters.com/Endava/744000166226475",
+    "title": "Finance Trainee",
+    "company": "ENDAVA ROMANIA SRL",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:23:17.471Z",
+    "date": "2026-12-10T21:32:16.034Z",
     "status": "scraped",
     "tags": [
-      "management proiect",
-      "planificare buget"
+      "analiză bugetară",
+      "audit"
     ],
-    "matchPercentage": 62,
-    "reason": "Working student în administrarea proiectelor, nivel potrivit și folosește direct planificare, buget și raportare."
+    "matchPercentage": 60,
+    "reason": "Program de graduate in finante, nivel potrivit si foloseste partial competentele de analiza bugetara si audit."
+  },
+  {
+    "url": "https://apply.workable.com/j/53493DD9A2",
+    "title": "Contract Specialist",
+    "company": "NUVEI SERVICES ROMANIA S.R.L.",
+    "location": [
+      "Iași",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-10T22:23:13.017Z",
+    "status": "scraped",
+    "tags": [
+      "negociere",
+      "interpretare legislativă"
+    ],
+    "matchPercentage": 60,
+    "reason": "Rol pe contracte care foloseste partial negocierea si interpretarea legislativa, la nivel acceptabil de mid."
   }
 ]
